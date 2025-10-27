@@ -1,0 +1,57 @@
+
+Version,
+  24.1;
+
+Building,
+  Simple Test Building,
+  0.0,
+  Suburbs,
+  0.04,
+  0.4,
+  FullExterior,
+  25,
+  6;
+
+GlobalGeometryRules,
+  UpperLeftCorner,
+  Counterclockwise,
+  World;
+
+Zone,
+  Zone 1,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  1,
+  1,
+  autocalculate,
+  autocalculate;
+
+BuildingSurface:Detailed,
+  Zn001:Wall001,
+  Wall,
+  Exterior Wall,
+  Zone 1,
+  Outdoors,
+  ,
+  SunExposed,
+  WindExposed,
+  0.5000000,
+  4,
+  0.0,0.0,3.0,
+  0.0,0.0,0.0,
+  0.0,10.0,0.0,
+  0.0,10.0,3.0;
+
+Material,
+  R13LAYER,
+  MediumRough,
+  0.1014984,
+  0.16,
+  608.7016,
+  1003.421;
+
+Construction,
+  R13WALL,
+  R13LAYER;
